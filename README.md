@@ -5,12 +5,19 @@ constrói uma carteira diversificada de ETFs, define os pesos usando otimizaçã
 e compara o resultado fora da amostra com o CDI.
 
 Vinícius Antiques Barbosa - 13731215
+
 Gustavo Arbex - 14576663
+
 Giovane Oliveira - 14614244
+
 Raquel Xavier Lopes - 14605320
+
 Maria Cecília Azevedo Pinho - 14708843
+
 Marcelo Tesch Cassiani - 14778348
+
 Lucas Pavan Martinez - 14591476
+
 Mayara Soares Santos - 14675948
 
 ## Escolha dos ativos
