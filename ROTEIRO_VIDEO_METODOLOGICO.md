@@ -2,7 +2,7 @@
 
 ## 0:00 a 0:25 - Abertura
 
-Olá, somos **[NOMES COMPLETOS DOS INTEGRANTES]**. Neste vídeo vamos explicar a
+Olá, somos  Vinícius Antiques Barbosa, Gustavo Arbex, Giovane Oliveira, Raquel Xavier Lopes, Maria Cecília Azevedo Pinho, Marcelo Tesch Cassiani, Lucas Pavan Martinez, Mayara Soares Santos. Neste vídeo vamos explicar a
 metodologia usada para construir uma carteira otimizada e comparar seu
 desempenho com o CDI.
 
