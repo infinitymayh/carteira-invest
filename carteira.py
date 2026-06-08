@@ -132,7 +132,7 @@ def otimizar(retornos_treino: pd.DataFrame, cdi_treino: pd.Series) -> np.ndarray
 def salvar_graficos(
     retornos_teste: pd.DataFrame, retorno_carteira: pd.Series, cdi_teste: pd.Series
 ) -> None:
-    """Cria dois gráficos simples para colocar nos vídeos."""
+    """graficos"""
     plt.style.use("seaborn-v0_8-whitegrid")
 
     comparacao = pd.DataFrame(
