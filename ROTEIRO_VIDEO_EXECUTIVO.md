@@ -2,7 +2,7 @@
 
 ## 0:00 a 0:30 - Abertura
 
-Olá, somos **[NOMES COMPLETOS DOS INTEGRANTES]**. Hoje apresentamos uma carteira
+Olá, somos Vinícius Antiques Barbosa, Gustavo Arbex, Giovane Oliveira, Raquel Xavier Lopes, Maria Cecília Azevedo Pinho, Marcelo Tesch Cassiani, Lucas Pavan Martinez, Mayara Soares Santos. Hoje apresentamos uma carteira
 diversificada para um investidor de perfil **moderado**, que busca crescimento
 de patrimônio, mas entende a importância de proteção e diversificação.
 
